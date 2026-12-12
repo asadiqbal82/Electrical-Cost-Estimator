@@ -1,12 +1,12 @@
-# ⚡ Electrical Cost Estimator (KSA)
+# Electrical Cost Estimator (KSA)
 
 **Estimating the cost of a building's electrical works, section by section, at the early design stage, using Machine Learning.**
 
-🔗 **[Live App](https://electrical-cost-estimator-by-asad.streamlit.app/)** · 📓 **[Notebook](electrical_cost_estimator.ipynb)**
+ **[Live App](https://electrical-cost-estimator-by-asad.streamlit.app/)** · **[Notebook](electrical_cost_estimator.ipynb)**
 
 ---
 
-## 📌 The Problem
+## The Problem
 
 At the concept stage, clients and project managers need an electrical budget long before drawings or a BOQ exist. These early figures usually come from rough rules of thumb (SAR per m²), which ignore what really drives cost: building type, finishing level, lighting style, smart controls and data requirements.
 
@@ -18,7 +18,7 @@ As a Mechanical Engineer with 8+ years of project experience in Pakistan, the UA
 
 ---
 
-## 🗂️ Data
+## Data
 
 | Item | Details |
 |---|---|
@@ -37,11 +37,11 @@ As a Mechanical Engineer with 8+ years of project experience in Pakistan, the UA
 | F. Earthing & protection | Earth pits, foundation earthing, lightning protection |
 | G. Testing & commissioning | 2.5% of sections A to F |
 
-> ⚠️ **Note:** The dataset is **synthetic**. Each building was priced with quantity rules × unit rates, adjusted for city, finishing level and year, plus random noise to reflect real-world variation. The unit rates are assumptions, so the same pipeline should be retrained on a company's real priced BOQs before practical use.
+> **Note:** The dataset is **synthetic**. Each building was priced with quantity rules × unit rates, adjusted for city, finishing level and year, plus random noise to reflect real-world variation. The unit rates are assumptions, so the same pipeline should be retrained on a company's real priced BOQs before practical use.
 
 ---
 
-## 🔍 Key Findings (EDA)
+## Key Findings (EDA)
 
 - **Area is the main driver:** correlation between built-up area and total cost is **0.949**.
 - **Finishing level matters:** average cost rises from **263 SAR/m²** (Standard) to **359 SAR/m²** (Luxury).
@@ -51,7 +51,7 @@ As a Mechanical Engineer with 8+ years of project experience in Pakistan, the UA
 
 ---
 
-## 🤖 Models
+## Models
 
 Three models were compared on 600 unseen test buildings (80/20 split, stratified by building type). Each model predicts all seven sections at once; the total is the sum of the sections.
 
@@ -59,7 +59,7 @@ Three models were compared on 600 unseen test buildings (80/20 split, stratified
 |---|---|---|---|
 | Linear Regression | 189,930 | 28.0% | 0.975 |
 | Random Forest | 165,753 | 7.5% | 0.974 |
-| **XGBoost** ✅ | **93,528** | **4.3%** | **0.991** |
+| **XGBoost** | **93,528** | **4.3%** | **0.991** |
 
 ![Model comparison](images/model_comparison.png)
 
@@ -69,7 +69,7 @@ Three models were compared on 600 unseen test buildings (80/20 split, stratified
 
 ---
 
-## 📊 Evaluation (XGBoost)
+## Evaluation (XGBoost)
 
 | Check | Result |
 |---|---|
@@ -85,7 +85,7 @@ The cross-validation results are almost identical in every fold, so the 4.3% tes
 
 ---
 
-## 🧠 What Drives the Estimate?
+## What Drives the Estimate?
 
 ![Feature importance](images/feature_importance.png)
 
@@ -95,7 +95,7 @@ The model relies on the same things an estimator would: the number of **workstat
 
 ---
 
-## 🖥️ The App
+## The App
 
 The [Streamlit app](https://electrical-cost-estimator-by-asad.streamlit.app/) lets a user enter the building details on one page and click **Calculate** to see:
 - The **estimated total cost** and **cost per m²**, with a ±10% likely range
@@ -112,11 +112,11 @@ streamlit run app.py
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 Python · Pandas · NumPy · Matplotlib · Seaborn · scikit-learn · XGBoost · Streamlit · openpyxl · Google Colab · GitHub
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ├── electrical_cost_estimator.ipynb   # Full analysis: data, EDA, models, evaluation
@@ -128,7 +128,7 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · scikit-learn · XGBoost ·
 
 ---
 
-## ⚠️ Limitations & Next Steps
+## Limitations & Next Steps
 
 - The data is synthetic and the unit rates are assumptions; the next step is to retrain on real priced BOQs.
 - The model is only reliable inside the training ranges (for example, villas of 300–1,200 m²); the app warns outside them.
@@ -137,8 +137,10 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · scikit-learn · XGBoost ·
 
 ---
 
-## 👤 About Me
+## About Me
 
 **Asad Iqbal**, Mechanical Engineer (8+ years in project engineering across Pakistan, UAE and KSA), applying Machine Learning to construction and engineering problems.
 
-💻 [GitHub](https://github.com/asadiqbal82) · 🏗️ [Project 1: Construction Delay Predictor](https://github.com/asadiqbal82/Construction-Project-Delay-Predictor)
+ [GitHub](https://github.com/asadiqbal82) · 
+ 
+ [Project 1: Construction Delay Predictor](https://github.com/asadiqbal82/Construction-Project-Delay-Predictor)
