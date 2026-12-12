@@ -141,6 +141,6 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · scikit-learn · XGBoost ·
 
 **Asad Iqbal**, Mechanical Engineer (8+ years in project engineering across Pakistan, UAE and KSA), applying Machine Learning to construction and engineering problems.
 
- [GitHub](https://github.com/asadiqbal82) · 
+**Github Account**: [GitHub](https://github.com/asadiqbal82) · 
  
- [Project 1: Construction Delay Predictor](https://github.com/asadiqbal82/Construction-Project-Delay-Predictor)
+**Previous Project**: [Project 1: Construction Delay Predictor](https://github.com/asadiqbal82/Construction-Project-Delay-Predictor)
