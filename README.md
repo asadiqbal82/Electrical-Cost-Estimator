@@ -14,7 +14,7 @@ This project asks: **Can a machine learning model give a reliable, section-by-se
 
 As a Mechanical Engineer with 8+ years of project experience in Pakistan, the UAE and Saudi Arabia, I structured the estimate the way a contractor prices it: seven BOQ sections, each driven by its own quantities and rates.
 
-**Scope:** from the SEC meter / MDB onwards. Transformers, generators and MV works are excluded.
+**Scope:** From the SEC meter / MDB onwards. Transformers, generators and MV works are excluded.
 
 ---
 
